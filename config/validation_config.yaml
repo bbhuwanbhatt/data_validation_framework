@@ -1,0 +1,13 @@
+# Data Validation Framework Configuration
+
+# Comparison settings
+comparison:
+  case_sensitive: false      # Ignore case when comparing values
+  ignore_whitespace: true    # Trim and normalize whitespace
+  null_as_empty: true        # Treat null and empty string as equivalent
+
+# Reporting settings
+reporting:
+  max_discrepancies_shown: 100    # Maximum discrepancies to show in report
+  include_duplicates: true        # Check for duplicate records
+  include_nulls: true             # Check for null/missing values

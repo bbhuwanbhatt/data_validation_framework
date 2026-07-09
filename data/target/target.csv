@@ -1,0 +1,6 @@
+id,name,email,age,department,salary
+1,John Doe,john@example.com,30,Engineering,85000
+2,Jane Smith,jane@example.com,28,Marketing,76000
+3,Bob Johnson,bob@example.com,35,Sales,80000
+4,Alice Brown,alice@example.com,33,Engineering,90000
+5,Charlie Wilson,charlie@example.com,29,HR,70000
